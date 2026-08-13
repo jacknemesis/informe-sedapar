@@ -1,0 +1,8 @@
+{
+  "name": "informe-sedapar",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp Cloud_City_Peru_Presentacion_2026.html dist/index.html"
+  }
+}
